@@ -33,9 +33,9 @@ requires a separate licence.
 
 ## Security reports
 
-Please send reports to [contact@norxs.com](mailto:contact@norxs.com) with `[SECURITY]` in the
-subject, and do not open a public issue. The file `SECURITY.md` of each repository states the
-times for the answer and the fix.
+Please send reports to [security@norxs.com](mailto:security@norxs.com) and do not open a public
+issue. The [security policy](https://www.norxs.com/security-policy) states the times for the
+answer and the fix.
 
 ---
 
