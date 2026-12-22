@@ -13,6 +13,4 @@ repository has no file of its own.
 | [`.github/ISSUE_TEMPLATE`](.github/ISSUE_TEMPLATE) | Forms for defects and proposals |
 | [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md) | Description of a change |
 
----
-
-*(c) 2026 norxs Technology LLC. All rights reserved.*
+(c) 2026 norxs Technology LLC

@@ -26,6 +26,4 @@ warning to permanent exclusion.
 This text is based on the [Contributor Covenant](https://www.contributor-covenant.org), version
 2.1, adapted to safety-related engineering.
 
----
-
-*(c) 2026 norxs Technology LLC. All rights reserved.*
+(c) 2026 norxs Technology LLC

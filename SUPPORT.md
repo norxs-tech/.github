@@ -10,6 +10,4 @@
 The repositories contain reference implementations. Support for a product is part of a separate
 agreement.
 
----
-
-*(c) 2026 norxs Technology LLC. All rights reserved.*
+(c) 2026 norxs Technology LLC

@@ -22,6 +22,4 @@ The source is published under the norxs Reference Implementation License. The `C
 each repository states the terms for contributions. Please submit your own work only, and make sure
 that your employer agrees.
 
----
-
-*(c) 2026 norxs Technology LLC. All rights reserved.*
+(c) 2026 norxs Technology LLC

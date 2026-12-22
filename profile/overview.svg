@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="474" viewBox="0 0 976 474" role="img" aria-labelledby="t d">
+<title id="t">Where the repositories apply in a zonal vehicle network</title>
+<desc id="d">Perception computer and zone ECUs reach the zonal gateway through a TSN switch. In the gateway, the application cores inspect, authenticate and evaluate the traffic. The safety core limits every driving command before it reaches steering, brakes and drive.</desc>
+<style>
+.bg{fill:#fff;stroke:#dde2e9}
+.m-t{font:500 14.5px 'IBM Plex Sans','Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#10151f}.m-s{font:500 11px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:.02em;fill:#4a5568}
+.m-l{font:500 11px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:.04em;fill:#4a5568}.m-l--signal,.m-l--dash{fill:#0869c9}.m-l--safe{fill:#c8261c}
+.m-c{font:500 11px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;letter-spacing:.06em;fill:#4a5568}
+.m-b{fill:#fff;stroke:#c3cbd6;stroke-width:1.3}.m-ours{stroke:#0869c9;stroke-width:1.6}.m-ink{stroke:#10151f}.m-soft{fill:#f6f7f9}.m-red{stroke:#c8261c}
+.m-frame{fill:#f6f7f9;stroke:#c3cbd6;stroke-width:1.2;stroke-dasharray:6 5}.m-bus{fill:#10151f}.m-rule{fill:none;stroke:#dde2e9}
+.m-k{fill:none;stroke:#4a5568;stroke-width:1.5}.m-k--signal{stroke:#0869c9}.m-k--net{stroke:#8f9aab}
+.m-k--dash{stroke:#0869c9;stroke-dasharray:2 5;stroke-linecap:round;stroke-width:2}.m-k--safe{stroke:#c8261c}
+.m-mq{fill:#0869c9}.m-mn{fill:#8f9aab}.m-mr{fill:#c8261c}.m-mp{fill:#10151f}
+.h{font:600 15px 'IBM Plex Sans','Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#10151f}.p{font:400 13px 'IBM Plex Sans','Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#4a5568}.v{font:500 12px 'IBM Plex Sans','Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#10151f}
+</style>
+<rect class="bg" x=".5" y=".5" width="975" height="473" rx="6"/>
+<g transform="translate(28 28)">
+<defs>
+<marker id="f-power" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+<path class="m-mp" d="M0 0.4 L8 4 L0 7.6 Z"/></marker>
+<marker id="f-signal" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+<path class="m-mq" d="M0 0.4 L8 4 L0 7.6 Z"/></marker>
+<marker id="f-net" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+<path class="m-mn" d="M0 0.4 L8 4 L0 7.6 Z"/></marker>
+<marker id="f-dash" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+<path class="m-mq" d="M0 0.4 L8 4 L0 7.6 Z"/></marker>
+<marker id="f-safe" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+<path class="m-mr" d="M0 0.4 L8 4 L0 7.6 Z"/></marker></defs>
+<rect class="m-frame" x="424" y="0" width="286" height="368"/>
+<text class="m-c" x="438" y="22">Zonal gateway · Cortex-A53</text>
+<rect class="m-frame" x="738" y="0" width="182" height="270"/>
+<text class="m-c" x="752" y="22">Cortex-M7</text>
+<path class="m-k m-k--net" d="M158 88.24 H214" marker-end="url(#f-net)"/>
+<path class="m-k m-k--net" d="M158 280 H214" marker-end="url(#f-net)" marker-start="url(#f-net)"/>
+<path class="m-k m-k--net" d="M374 69 H444" marker-end="url(#f-net)"/>
+<path class="m-k m-k--signal" d="M567 100 V122" marker-end="url(#f-signal)"/>
+<path class="m-k m-k--signal" d="M567 184 V206" marker-end="url(#f-signal)"/>
+<path class="m-k m-k--signal" d="M567 268 V290" marker-end="url(#f-signal)" marker-start="url(#f-signal)"/>
+<path class="m-k m-k--safe" d="M690 229 H756" marker-end="url(#f-safe)"/>
+<path class="m-k m-k--safe" d="M829 252 V300" marker-end="url(#f-safe)"/>
+<rect class="m-b" x="0" y="50" width="158" height="76"/>
+<text class="m-t" x="79" y="75.5" text-anchor="middle">Perception</text>
+<text class="m-t" x="79" y="93.5" text-anchor="middle">computer</text>
+<text class="m-s" x="79" y="110.5" text-anchor="middle">driving commands</text>
+<rect class="m-b" x="6" y="236" width="152" height="76"/>
+<rect class="m-b" x="0" y="242" width="152" height="76"/>
+<text class="m-t" x="76" y="276.5" text-anchor="middle">Zone ECUs</text>
+<text class="m-s" x="76" y="293.5" text-anchor="middle">sensors, actuators</text>
+<rect class="m-b m-ours" x="214" y="38" width="160" height="314"/>
+<text class="m-t" x="294" y="173.5" text-anchor="middle">TSN switch,</text>
+<text class="m-t" x="294" y="191.5" text-anchor="middle">configured and</text>
+<text class="m-t" x="294" y="209.5" text-anchor="middle">supervised</text>
+<text class="m-s" x="294" y="226.5" text-anchor="middle">tsn-zonal-backbone</text>
+<rect class="m-b m-ours" x="444" y="38" width="246" height="62"/>
+<text class="m-t" x="567" y="65.5" text-anchor="middle">Intrusion detection</text>
+<text class="m-s" x="567" y="82.5" text-anchor="middle">automotive-idps-agent</text>
+<rect class="m-b m-ours" x="444" y="122" width="246" height="62"/>
+<text class="m-t" x="567" y="149.5" text-anchor="middle">Authentication of zone ECUs</text>
+<text class="m-s" x="567" y="166.5" text-anchor="middle">zonal-zero-trust-auth</text>
+<rect class="m-b m-ours" x="444" y="206" width="246" height="62"/>
+<text class="m-t" x="567" y="233.5" text-anchor="middle">Services and sensor health</text>
+<text class="m-s" x="567" y="250.5" text-anchor="middle">autosar-soa-gateway</text>
+<rect class="m-b m-ours" x="444" y="290" width="246" height="62"/>
+<text class="m-t" x="567" y="317.5" text-anchor="middle">Plausibility of commands</text>
+<text class="m-s" x="567" y="334.5" text-anchor="middle">sotif-plausibility-gate</text>
+<rect class="m-b m-ours" x="756" y="38" width="146" height="214"/>
+<text class="m-t" x="829" y="141.5" text-anchor="middle">Safety supervisor</text>
+<text class="m-s" x="829" y="158.5" text-anchor="middle">safety-supervisor</text>
+<rect class="m-b" x="756" y="300" width="146" height="52"/>
+<text class="m-t" x="829" y="322" text-anchor="middle">Steering, brakes,</text>
+<text class="m-t" x="829" y="340" text-anchor="middle">drive</text>
+<path class="m-rule" d="M0 392 H920"/>
+<rect class="m-b m-ours" x="1" y="403" width="22" height="13"/>
+<text class="m-c" x="32" y="414">Published by norxs</text>
+<path class="m-k m-k--signal" d="M210.144 410 H236.144"/>
+<text class="m-c" x="245.144" y="414">Data and calls</text>
+<path class="m-k m-k--net" d="M391.256 410 H417.256"/>
+<text class="m-c" x="426.256" y="414">Network</text>
+<path class="m-k m-k--safe" d="M516.312 410 H542.312"/>
+<text class="m-c" x="551.312" y="414">Safety path</text>
+</g>
+</svg>
