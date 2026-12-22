@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vulnerability
+    url: https://www.norxs.com/security-policy
+    about: Please report vulnerabilities in private. This page describes how.
+  - name: License for a product
+    url: https://www.norxs.com/licensing
+    about: Rights for use in products, integration, safety and security work products.

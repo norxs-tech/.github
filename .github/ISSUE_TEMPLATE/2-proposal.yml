@@ -1,0 +1,24 @@
+name: Proposal
+description: An extension or a change of an interface
+title: "<short description>"
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use
+    attributes:
+      label: Use case
+      description: What do you want to do, and what is missing for it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Interface, behaviour, reaction to faults
+    validations:
+      required: true
+  - type: textarea
+    id: effects
+    attributes:
+      label: Effects
+      description: Standard and clause, timing, memory, existing users

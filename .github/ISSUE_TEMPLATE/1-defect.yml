@@ -1,0 +1,52 @@
+name: Defect
+description: Something does not behave as documented
+title: "<module>: <short description>"
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please report vulnerabilities in private, see the security policy of the repository.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module or file
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: Behaviour
+      description: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands, configuration or a test case. Please leave out personal data.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Host system, compiler and its version, target, build options
+    validations:
+      required: true
+  - type: input
+    id: clause
+    attributes:
+      label: Standard and clause
+      description: If the defect concerns a requirement of a standard
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      render: text
