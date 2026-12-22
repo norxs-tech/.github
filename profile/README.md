@@ -33,12 +33,12 @@ vehicle architecture on processors such as the NXP S32G.
 
 | Repository | Evidence |
 |---|---|
-| [zonal-zero-trust-auth](https://github.com/norxs-tech/zonal-zero-trust-auth)<br>Authenticates zone ECUs by challenge and response | 99 tests, 97.8 % of the lines covered; every threat traced to its test |
-| [tsn-zonal-backbone](https://github.com/norxs-tech/tsn-zonal-backbone)<br>Calculates delay bounds and supervises clock, redundant paths and safe state of a TSN switch | 100 tests, 99.9 %; bounds confirmed in 6,323 comparisons with a simulated port |
-| [automotive-idps-agent](https://github.com/norxs-tech/automotive-idps-agent)<br>Detects and blocks forbidden SOME/IP messages | 60 tests, 99.8 %; fuzzing and a run on virtual networks with every push |
-| [autosar-soa-gateway](https://github.com/norxs-tech/autosar-soa-gateway)<br>Connects perception computer and safety controller, with access control and arbitration of the sensor health | 142 tests, 93.1 %; fuzzing from the message to the command |
-| [safety-supervisor](https://github.com/norxs-tech/safety-supervisor)<br>Limits driving commands to what speed and road friction permit | 13 test groups, 96.5 %; every requirement linked with code and test |
-| [sotif-plausibility-gate](https://github.com/norxs-tech/sotif-plausibility-gate)<br>Checks driving commands for plausibility (ISO 21448); post-quantum and V2X extensions | 55 tests, 99.7 %; safety arbitrator checked in all 896 combinations |
+| [zonal-zero-trust-auth](https://github.com/norxs-tech/zonal-zero-trust-auth)<br>Authenticates zone ECUs by challenge and response | 99 tests, 97.8&nbsp;% of the lines covered; every threat traced to its test |
+| [tsn-zonal-backbone](https://github.com/norxs-tech/tsn-zonal-backbone)<br>Calculates delay bounds and supervises clock, redundant paths and safe state of a TSN switch | 100 tests, 99.9&nbsp;%; bounds confirmed in 6,323 comparisons with a simulated port |
+| [automotive-idps-agent](https://github.com/norxs-tech/automotive-idps-agent)<br>Detects and blocks forbidden SOME/IP messages | 60 tests, 99.8&nbsp;%; fuzzing and a run on virtual networks with every push |
+| [autosar-soa-gateway](https://github.com/norxs-tech/autosar-soa-gateway)<br>Connects perception computer and safety controller, with access control and arbitration of the sensor health | 142 tests, 93.1&nbsp;%; fuzzing from the message to the command |
+| [safety-supervisor](https://github.com/norxs-tech/safety-supervisor)<br>Limits driving commands to what speed and road friction permit | 13 test groups, 96.5&nbsp;%; every requirement linked with code and test |
+| [sotif-plausibility-gate](https://github.com/norxs-tech/sotif-plausibility-gate)<br>Checks driving commands for plausibility (ISO 21448); post-quantum and V2X extensions | 55 tests, 99.7&nbsp;%; safety arbitrator checked in all 896 combinations |
 
 Every repository also contains its safety and security analyses or the mapping to the standards,
 a bill of materials in SPDX format, and a list of what an integrator still has to add.
