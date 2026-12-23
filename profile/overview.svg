@@ -59,7 +59,7 @@
 <text class="m-s" x="567" y="166.5" text-anchor="middle">zonal-zero-trust-auth</text>
 <rect class="m-b m-ours" x="444" y="206" width="246" height="62"/>
 <text class="m-t" x="567" y="233.5" text-anchor="middle">Services and sensor health</text>
-<text class="m-s" x="567" y="250.5" text-anchor="middle">autosar-soa-gateway</text>
+<text class="m-s" x="567" y="250.5" text-anchor="middle">vehicle-soa-gateway</text>
 <rect class="m-b m-ours" x="444" y="290" width="246" height="62"/>
 <text class="m-t" x="567" y="317.5" text-anchor="middle">Plausibility of commands</text>
 <text class="m-s" x="567" y="334.5" text-anchor="middle">sotif-plausibility-gate</text>
