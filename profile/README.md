@@ -3,7 +3,7 @@
 norxs develops hardware and software for safety-critical systems. One team takes a product from
 the hazard analysis through design and test to the evidence that an assessor needs.
 
-## Capability
+## Experience
 
 <!-- capability -->
 
@@ -22,7 +22,7 @@ the hazard analysis through design and test to the evidence that an assessor nee
 
 <!-- /capability -->
 
-Programmes and products in every field: [www.norxs.com/capability](https://www.norxs.com/capability/)
+Completed programmes in every field: [www.norxs.com/capability](https://www.norxs.com/capability/)
 
 ## Published source
 
