@@ -49,7 +49,7 @@ Two tools for any safety project, under the Apache License 2.0:
 
 | Repository | Evidence |
 |---|---|
-| [safety-tracing-log](https://github.com/norxs-tech/safety-tracing-log)<br>Records every change of safety parameters and safety software; altered records are found | 114 tests on 32-bit Arm, big-endian and x86-64, 100&nbsp;%, MC/DC measured; designed for Regulation (EU) 2023/1230 |
+| [safety-tracing-log](https://github.com/norxs-tech/safety-tracing-log)<br>Records every change of safety parameters and safety software; altered records are found | 117 tests on 32-bit Arm, big-endian and x86-64, 100&nbsp;%, MC/DC measured; designed for Regulation (EU) 2023/1230 |
 | [evidence-graph](https://github.com/norxs-tech/evidence-graph)<br>Names the safety evidence that a change invalidates | 137 tests, 100&nbsp;%; checks its own evidence with every push |
 
 ## Verified releases
