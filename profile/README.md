@@ -40,8 +40,17 @@ vehicle architecture on processors such as the NXP S32G.
 | [safety-supervisor](https://github.com/norxs-tech/safety-supervisor)<br>Limits driving commands to what speed and road friction permit | 13 test groups, 99.0&nbsp;%, MC/DC measured; every requirement linked with code and test |
 | [sotif-plausibility-gate](https://github.com/norxs-tech/sotif-plausibility-gate)<br>Checks driving commands for plausibility (ISO 21448); post-quantum and V2X extensions | 55 tests, 99.7&nbsp;%, MC/DC measured; safety arbitrator checked in all 896 combinations |
 
-Every repository also contains its safety and security analyses or the mapping to the standards,
-a bill of materials in SPDX format, and a list of what an integrator still has to add.
+Every repository of the stack also contains its safety and security analyses or the mapping to the
+standards, a bill of materials in SPDX format, and a list of what an integrator still has to add.
+
+## Open source
+
+Two tools for any safety project, under the Apache License 2.0:
+
+| Repository | Evidence |
+|---|---|
+| [safety-tracing-log](https://github.com/norxs-tech/safety-tracing-log)<br>Records every change of safety parameters and safety software; altered records are found | 114 tests on 32-bit Arm, big-endian and x86-64, 100&nbsp;%, MC/DC measured; designed for Regulation (EU) 2023/1230 |
+| [evidence-graph](https://github.com/norxs-tech/evidence-graph)<br>Names the safety evidence that a change invalidates | 137 tests, 100&nbsp;%; checks its own evidence with every push |
 
 ## Verified releases
 
@@ -54,9 +63,10 @@ gh attestation verify <archive> --owner norxs-tech
 
 ## License
 
-The source can be read, compiled and run for evaluation under the
+The source of the reference stack can be read, compiled and run for evaluation under the
 [norxs Reference Implementation License](https://www.norxs.com/licensing). Use in a product
-requires a commercial license.
+requires a commercial license. safety-tracing-log and evidence-graph are open source under the
+Apache License 2.0.
 
 ## Contact
 

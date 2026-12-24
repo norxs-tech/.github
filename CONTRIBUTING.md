@@ -18,8 +18,8 @@ repository adds its coding standard and its tests.
 
 ## License of your contribution
 
-The source is published under the norxs Reference Implementation License. The `CONTRIBUTING.md` of
-each repository states the terms for contributions. Please submit your own work only, and make sure
-that your employer agrees.
+safety-tracing-log and evidence-graph are published under the Apache License 2.0, the other source
+under the norxs Reference Implementation License. The `CONTRIBUTING.md` of each repository states the
+terms for contributions. Please submit your own work only, and make sure that your employer agrees.
 
 (c) 2026 norxs Technology LLC
